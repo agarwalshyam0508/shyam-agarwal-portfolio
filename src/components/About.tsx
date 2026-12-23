@@ -15,13 +15,13 @@ export function About() {
       icon: Database,
       title: "Grounding & High-Precision RAG",
       description:
-        "Designing hybrid retrieval architectures over complex enterprise PDFs and SQL databases using custom FAISS indexing, metadata chunking, and strict citation verification."
+        "Designing hybrid retrieval architectures over complex enterprise PDFs and SQL databases using embedding-based retrieval, metadata chunking, and strict citation verification."
     },
     {
       icon: Network,
       title: "Evaluation & Production Observability",
       description:
-        "Benchmarking LLM behavior, response latency, and hallucination rates via LangSmith to optimize prompts, fine-tuning datasets, and retrieval precision systematically."
+        "Benchmarking LLM behavior, response latency, and hallucination rates via LangSmith to optimize prompts and retrieval precision systematically."
     }
   ];
 

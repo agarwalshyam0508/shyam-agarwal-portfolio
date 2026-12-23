@@ -143,6 +143,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             )}
+            {project.githubUrl && (
             <a
               href={project.githubUrl}
               target="_blank"
@@ -152,6 +153,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               <Github className="w-3.5 h-3.5" />
               <span>View Repository</span>
             </a>
+            )}
           </div>
         </div>
       </div>
