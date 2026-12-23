@@ -18,7 +18,7 @@ export function Hero() {
               {personal.location}
             </span>
             <span aria-hidden="true">·</span>
-            <span>Open to AI Engineering & Research Roles</span>
+            <span>Part-time AI/ML internships · Graduate roles autumn 2027</span>
           </div>
 
           {/* Display Headline */}
@@ -91,7 +91,7 @@ export function Hero() {
                   <div>
                     <span className="font-semibold text-zinc-900 dark:text-zinc-100">Core Expertise: </span>
                     <span className="text-zinc-600 dark:text-zinc-400">
-                      LangGraph, LangChain, RAG Pipelines, FAISS, OpenAI GPT-4, Claude 3.5, Gemini, LangSmith, FastAPI, Python
+                      LangGraph, LangChain, RAG Pipelines, OpenAI GPT-4, Claude 3.5, Gemini, LangSmith, Python
                     </span>
                   </div>
                 </div>
@@ -108,7 +108,7 @@ export function Hero() {
                   <CheckCircle2 className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5" />
                   <div>
                     <span className="font-semibold text-zinc-900 dark:text-zinc-100">Availability: </span>
-                    <span className="text-zinc-600 dark:text-zinc-400">Open to UK on-site, hybrid, and remote opportunities</span>
+                    <span className="text-zinc-600 dark:text-zinc-400">Part-time during term (20 hours/week maximum), Edinburgh or remote; AI/ML graduate roles from autumn 2027</span>
                   </div>
                 </div>
               </div>

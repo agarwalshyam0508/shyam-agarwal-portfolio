@@ -138,6 +138,7 @@ export function Projects() {
                       <ExternalLink className="w-3.5 h-3.5" />
                     </a>
                   )}
+                  {project.githubUrl && (
                   <a
                     href={project.githubUrl}
                     target="_blank"
@@ -147,6 +148,7 @@ export function Projects() {
                   >
                     <Github className="w-4 h-4" />
                   </a>
+                  )}
                 </div>
               </div>
             </div>

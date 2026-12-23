@@ -23,7 +23,7 @@ export function Contact() {
             Let's build intelligent, scalable AI systems together
           </h2>
           <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
-            Open to full-time AI Engineering roles, applied research opportunities, and high-impact contract collaborations.
+            MSc Artificial Intelligence at Heriot-Watt, completing September 2027. Available part-time during term (20 hours/week maximum), Edinburgh or remote, and interested in AI/ML graduate roles starting autumn 2027.
           </p>
         </div>
 

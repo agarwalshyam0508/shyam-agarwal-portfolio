@@ -98,11 +98,11 @@ export const portfolioData: PortfolioData = {
     summary:
       "I am an AI Engineer and MSc Artificial Intelligence student at Heriot-Watt University, Edinburgh, with 2 years of industry experience designing and deploying production-grade AI systems. At Lorvensoft Tech, I architected 15+ LLM applications, custom RAG pipelines, and autonomous agents orchestrated via LangChain and LangGraph. I also mentor undergraduate researchers at BITS Pilani and co-author research on agentic systems for workflow automation. I turn complex AI architectures into reliable, low-latency, and observable systems for enterprise needs.",
     targetRoles: ["AI Engineer", "LLM Application Engineer", "Agentic AI Specialist", "Applied AI Researcher"],
-    location: "Edinburgh, UK · Hyderabad, India",
+    location: "Edinburgh, UK",
     email: "agarwalshyam050802@gmail.com",
     phone: "+44 7344818623",
     github: "https://github.com/agarwalshyam0508",
-    linkedin: "https://www.linkedin.com/in/shyam-agarwal-27aa3a253",
+    linkedin: "https://www.linkedin.com/in/shyam-agarwal-6779b2457",
     resumePdfUrl: "/resume.pdf",
     avatarUrl: "/images/PPWAI.png",
     quickStats: [
@@ -124,7 +124,7 @@ export const portfolioData: PortfolioData = {
       {
         value: "1",
         label: "Research Paper",
-        sublabel: "Agentic AI automation (in submission)"
+        sublabel: "Agentic AI automation (in preparation for submission)"
       }
     ]
   },
@@ -153,7 +153,6 @@ export const portfolioData: PortfolioData = {
         "LangSmith",
         "RAG",
         "Vector Embeddings",
-        "FastAPI",
         "Python"
       ]
     },
@@ -187,11 +186,10 @@ export const portfolioData: PortfolioData = {
       startDate: "May 2024",
       endDate: "Jun 2024",
       bullets: [
-        "Completed end-to-end data science workflows covering data cleaning, exploratory data analysis, feature engineering, and predictive model development using Scikit-Learn, TensorFlow, and Pandas on real-world datasets."
+        "Completed end-to-end data science workflows covering data cleaning, exploratory data analysis, feature engineering, and predictive model development using TensorFlow and Pandas on real-world datasets."
       ],
       technologies: [
         "Python",
-        "Scikit-Learn",
         "TensorFlow",
         "Pandas",
         "Data Cleaning",
@@ -212,13 +210,13 @@ export const portfolioData: PortfolioData = {
         "Architected an end-to-end conversational RAG pipeline featuring embedding-based semantic retrieval, custom LangChain hybrid retrievers, sliding-window conversational memory, and source verification guardrails.",
       keyOutcome:
         "Delivered citation-grounded answers with precise line/page source attribution, high factual accuracy, and reliable follow-up synthesis across complex technical queries.",
-      techStack: ["Python", "LangChain", "LangGraph", "OpenAI GPT-4", "FAISS", "Vector Embeddings"],
-      githubUrl: "https://github.com/agarwalshyam0508",
+      techStack: ["Python", "LangChain", "LangGraph", "OpenAI GPT-4", "Vector Embeddings"],
+      githubUrl: "",
       liveDemoUrl: "",
       featured: true,
       architectureDetails: [
         "Semantic document chunking with metadata preservation (file source, section, page headers).",
-        "FAISS vector store for sub-millisecond similarity indexing combined with custom hybrid reranking.",
+        "Embedding-based vector retrieval combined with custom hybrid reranking.",
         "LangGraph conversational state machine maintaining short-term context and clarifying ambiguous queries.",
         "Structured output validation prompting that enforces source citation before generating synthesizing text."
       ]
@@ -234,15 +232,15 @@ export const portfolioData: PortfolioData = {
         "Developed a fully autonomous, multi-step AI agent using LangGraph for dynamic tool selection, automatic SQL schema discovery, query generation, safety verification, and structured data transformation.",
       keyOutcome:
         "Engineered strict execution guardrails, structured output schemas, and auditable logging pipelines ensuring reliable, deterministic agent actions with minimal human intervention.",
-      techStack: ["Python", "LangGraph", "LangChain", "FastAPI", "PostgreSQL", "Pydantic"],
-      githubUrl: "https://github.com/agarwalshyam0508",
+      techStack: ["Python", "LangGraph", "LangChain", "SQL", "Pydantic"],
+      githubUrl: "",
       liveDemoUrl: "",
       featured: true,
       architectureDetails: [
         "LangGraph cyclical state graph with conditional routing between database inspection, SQL drafting, and safety validation.",
         "Read-only SQL permission sandbox preventing destructive data mutations and unauthorized table access.",
         "Pydantic schemas for deterministic tool calling and structured response payload generation.",
-        "FastAPI service wrapper with comprehensive transaction logging and error recovery loops."
+        "Service wrapper with comprehensive transaction logging and error recovery loops."
       ]
     },
     {
@@ -256,8 +254,8 @@ export const portfolioData: PortfolioData = {
         "Led a cross-functional team of 4 to design, train, and deploy a non-invasive CNN-based diagnostic system using ResNet architecture and transfer learning on Kaggle clinical imaging datasets.",
       keyOutcome:
         "Achieved 95% diagnostic accuracy on medical image validation data; delivered a full-stack web application with React.js frontend and Firebase backend; awarded Outstanding (O) Grade — the highest possible capstone evaluation.",
-      techStack: ["Python", "TensorFlow", "ResNet", "React.js", "Firebase", "Scikit-Learn"],
-      githubUrl: "https://github.com/agarwalshyam0508",
+      techStack: ["Python", "TensorFlow", "ResNet", "React.js", "Firebase"],
+      githubUrl: "",
       liveDemoUrl: "",
       featured: true,
       architectureDetails: [
@@ -279,13 +277,76 @@ export const portfolioData: PortfolioData = {
       keyOutcome:
         "Standardized prompt engineering patterns across 5 micro-apps, enabling systematic benchmarking of model behavior, output quality, and latency across varied prompt configurations.",
       techStack: ["Python", "LangChain", "OpenAI API", "Streamlit", "Pandas"],
-      githubUrl: "https://github.com/agarwalshyam0508",
+      githubUrl: "",
       liveDemoUrl: "",
       featured: false,
       architectureDetails: [
         "5 specialized micro-apps: Sentiment Analysis, Review Entity Extraction, Slang-to-Formal Conversion, Automated Blog Generation, Multi-Document Summarization.",
         "Streamlit interactive dashboard enabling instant parameter adjustments (temperature, model version, system prompts).",
         "Structured output schemas converting unstructured text into clean JSON tabular outputs."
+      ]
+    },
+    {
+      id: "clinical-trial-matching-agent",
+      title: "Clinical Trial Matching Agent",
+      category: "agents",
+      categoryLabel: "AI Agents & Healthcare ML",
+      problem:
+        "Matching patients to suitable clinical trials means searching large, criteria-heavy trial registries where keyword search alone misses relevant studies and eligibility details.",
+      solution:
+        "Building a LangGraph agent that matches patients to ClinicalTrials.gov trials, with a BM25 baseline and dense/hybrid retrieval evaluated on the TREC Clinical Trials 2021/2022 collections.",
+      keyOutcome:
+        "In development (2026): retrieval approach benchmarked against established TREC collections rather than asserted, with eligibility criteria kept explicit in the matching flow.",
+      techStack: ["Python", "LangGraph", "LangChain", "BM25", "Hybrid Retrieval", "LLM Evaluation"],
+      githubUrl: "https://github.com/agarwalshyam0508/trial-matcher",
+      liveDemoUrl: "",
+      featured: true,
+      architectureDetails: [
+        "LangGraph agent flow over ClinicalTrials.gov trial records and eligibility criteria.",
+        "BM25 baseline compared with dense and hybrid retrieval on TREC Clinical Trials 2021/2022.",
+        "Evaluation-first design: retrieval quality measured before agent behaviour is layered on top."
+      ]
+    },
+    {
+      id: "brain-tumour-segmentation",
+      title: "Brain Tumour Segmentation and Classification",
+      category: "vision",
+      categoryLabel: "Deep Learning & Medical Imaging",
+      problem:
+        "Segmenting and classifying brain tumours from MRI, alongside linked text reports, needs a pipeline that handles multimodal clinical data carefully and evaluates honestly.",
+      solution:
+        "MSc team project (F21DL, in progress): leading a team of five on BraTS MRI segmentation and classification with linked text reports, owning pipeline architecture and model evaluation.",
+      keyOutcome:
+        "In progress — pipeline and evaluation design under way; no results claimed yet.",
+      techStack: ["Python", "PyTorch", "Medical Imaging", "BraTS", "Model Evaluation"],
+      githubUrl: "",
+      liveDemoUrl: "",
+      featured: false,
+      architectureDetails: [
+        "Team lead of five; pipeline architecture and model evaluation responsibilities.",
+        "BraTS MRI data combined with linked text reports.",
+        "No performance claims until evaluation is complete."
+      ]
+    },
+    {
+      id: "neural-network-inverse-kinematics",
+      title: "Neural Network Inverse Kinematics",
+      category: "vision",
+      categoryLabel: "Robotics & Machine Learning",
+      problem:
+        "Inverse kinematics for robot arms is typically solved analytically or iteratively; a learned model needs to show it can reach target positions accurately across different arm geometries.",
+      solution:
+        "MSc team project (F21RO): led a team of four building a shared MLP (2x256 ReLU, Adam) for Niryo Ned and Epson SCARA arms simulated in Webots.",
+      keyOutcome:
+        "Mean TCP error of approximately 2.6-8.4 mm across the two simulated arms.",
+      techStack: ["Python", "PyTorch", "MLP", "Webots", "Robotics"],
+      githubUrl: "https://github.com/yvn2000/IntelligentRobotics_IKNN",
+      liveDemoUrl: "",
+      featured: false,
+      architectureDetails: [
+        "Shared MLP architecture (2x256 ReLU, Adam optimiser) across two arm geometries.",
+        "Niryo Ned and Epson SCARA arms simulated in Webots.",
+        "Evaluated on mean tool-centre-point (TCP) positioning error."
       ]
     }
   ],
@@ -299,8 +360,7 @@ export const portfolioData: PortfolioData = {
         "Anthropic Claude 3.5",
         "Google Gemini Pro",
         "Prompt Engineering",
-        "Fine-tuning (QLoRA, LoRA)",
-        "HuggingFace Transformers",
+        "LLM Evaluation",
         "Structured Output Parsing",
         "Hallucination Mitigation"
       ]
@@ -310,11 +370,10 @@ export const portfolioData: PortfolioData = {
       description: "Knowledge grounding, retrieval topologies, and semantic search",
       skills: [
         "Semantic Search & Embeddings",
-        "FAISS Indexing",
         "Custom LangChain Retrievers",
         "Hybrid Search Strategies",
         "Citation-Aware Grounding",
-        "Document Chunking & ETL",
+        "Document Chunking",
         "Vector Database Design"
       ]
     },
@@ -347,30 +406,24 @@ export const portfolioData: PortfolioData = {
       skills: [
         "TensorFlow",
         "PyTorch",
-        "Scikit-Learn",
         "Keras",
         "CNNs (ResNet Architecture)",
         "RNNs",
         "Transformers",
         "NumPy & Pandas",
-        "Matplotlib & Seaborn"
+        "Matplotlib"
       ]
     },
     {
-      category: "Cloud, Infrastructure & MLOps",
-      description: "API backends, containerization, deployment, and cloud storage",
+      category: "Tools & Platforms",
+      description: "Development tools, app frameworks, and data platforms",
       skills: [
-        "FastAPI",
-        "Flask",
-        "Django",
         "Streamlit",
-        "AWS (EC2, S3, RDS)",
-        "Docker",
-        "Kubernetes Basics",
-        "LangServe",
         "Git & GitHub",
-        "PostgreSQL & MongoDB",
+        "React.js",
         "Firebase",
+        "MongoDB",
+        "Power BI",
         "Agile / Scrum"
       ]
     }
@@ -384,13 +437,13 @@ export const portfolioData: PortfolioData = {
       institution: "Heriot-Watt University",
       location: "Edinburgh, Scotland, UK",
       startDate: "Sep 2026",
-      endDate: "Present",
-      highlight: "Active postgraduate research in data mining, neural networks, and agentic intelligence.",
+      endDate: "Sep 2027",
+      highlight: "Postgraduate study in artificial intelligence, intelligent agents, robotics, and machine learning; completing September 2027.",
       relevantModules: [
-        "Data Mining & Machine Learning (F21DL)",
-        "Intelligent Systems",
-        "Neural Networks",
-        "Research Methods in AI"
+        "Artificial Intelligence and Intelligent Agents (F29AI)",
+        "Intelligent Robotics (F21RO)",
+        "Data Mining and Machine Learning (F21DL)",
+        "Biologically Inspired Computation (F21BC)"
       ]
     },
     {
@@ -401,7 +454,6 @@ export const portfolioData: PortfolioData = {
       location: "Hyderabad, India",
       startDate: "Dec 2020",
       endDate: "May 2024",
-      grade: "CGPA: 6.98",
       highlight: "Technical Lead for 4-engineer capstone project 'AnemiaNet'; awarded highest possible grade 'Outstanding (O)'.",
       relevantModules: [
         "Machine Learning",
@@ -417,7 +469,7 @@ export const portfolioData: PortfolioData = {
 
   research: {
     title: "Agentic AI Systems for Organisational Workflow Automation",
-    status: "In Progress / Submission Preparation",
+    status: "In preparation for submission",
     coAuthors: "Co-authored with BITS Pilani researchers",
     targetVenue: "Targeting peer-reviewed AI/ML conference",
     description:
@@ -428,27 +480,22 @@ export const portfolioData: PortfolioData = {
     {
       title: "Generative AI Bootcamp",
       issuer: "Udemy",
-      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-27aa3a253"
+      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-6779b2457"
     },
     {
       title: "AI Engineering Core Track",
       issuer: "Udemy",
-      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-27aa3a253"
+      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-6779b2457"
     },
     {
       title: "Supervised Machine Learning",
       issuer: "DeepLearning.AI / Coursera (Andrew Ng)",
-      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-27aa3a253"
+      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-6779b2457"
     },
     {
       title: "Machine Learning with Python",
       issuer: "IBM",
-      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-27aa3a253"
-    },
-    {
-      title: "IBM SPSS Modeler Certification",
-      issuer: "IBM",
-      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-27aa3a253"
+      credentialUrl: "https://www.linkedin.com/in/shyam-agarwal-6779b2457"
     }
   ],
 
